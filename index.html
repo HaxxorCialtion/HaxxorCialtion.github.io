@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>石枭昕 / Xiaoxin Shi</title>
-  <meta name="description" content="石枭昕，上海交通大学与上海创智学院博士研究生，研究大语言模型后训练、推理系统、具身智能 Agent 与端侧多模态模型。" />
+  <meta name="description" content="石枭昕，上海交通大学与上海创智学院直博研究生，研究设备原生并行大模型架构、后训练与强化学习、端侧推理系统及具身实时智能体。" />
   <meta property="og:title" content="石枭昕 / Xiaoxin Shi" />
-  <meta property="og:description" content="LLM post-training, inference infrastructure, embodied agents, and on-device AI." />
+  <meta property="og:description" content="Device-native parallel LLMs, post-training &amp; RL, edge inference systems, and real-time embodied agents." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://haxxorcialtion.github.io/" />
   <link rel="canonical" href="https://haxxorcialtion.github.io/" />
   <link rel="alternate" hreflang="en" href="https://haxxorcialtion.github.io/en/" />
-  <link rel="stylesheet" href="./assets/style.css?v=20261108-previews" />
+  <link rel="stylesheet" href="./assets/style.css?v=20261212" />
 </head>
 <body>
   <main class="page">
@@ -24,22 +24,22 @@
         <a class="language-link" href="./en/" lang="en">English</a>
       </nav>
 
-      <p class="eyebrow">LLM post-training · Inference infra · Embodied agents · On-device AI</p>
+      <p class="eyebrow">Device-Native LLMs · Parallel Decoding · Post-Training &amp; RL · Embodied Systems</p>
       <div class="hero-body">
-      <div class="hero-copy">
-      <h1>石枭昕 <span>Xiaoxin Shi</span></h1>
-      <p class="lead">
-        研究方向：大语言模型架构与后训练、实时 Function Calling、推理系统优化、具身智能 Agent、端侧多模态模型。
-      </p>
-      <p class="current">
-        上海创智学院 / 上海交通大学博士研究生（LLM 方向），导师黄增峰教授。
-      </p>
-        <div class="link-row" aria-label="个人链接">
-          <a href="mailto:cialtion737410@sjtu.edu.cn">Email</a>
-          <a href="https://github.com/HaxxorCialtion" target="_blank" rel="me noopener">GitHub</a>
-          <a class="startup-link" href="https://simplelove.fun/" target="_blank" rel="noopener">SimpleFun ↗</a>
+        <div class="hero-copy">
+          <h1>石枭昕 <span>Xiaoxin Shi</span></h1>
+          <p class="lead">
+            研究与工程聚焦：面向真实设备算力与带宽约束的大模型多路并行架构、强化学习后训练、端侧窄批推理系统及实时具身交互闭环。
+          </p>
+          <p class="current">
+            上海创智学院 / 上海交通大学直博研究生（导师：黄增峰教授） · 上海简爱智生科技有限公司创始人。
+          </p>
+          <div class="link-row" aria-label="个人链接">
+            <a href="mailto:cialtion737410@sjtu.edu.cn">Email</a>
+            <a href="https://github.com/HaxxorCialtion" target="_blank" rel="me noopener">GitHub</a>
+            <a class="startup-link" href="https://www.simplelove.fun/" target="_blank" rel="noopener">SimpleLove 官网 ↗</a>
+          </div>
         </div>
-      </div>
         <nav class="featured-links" aria-label="个人资料">
           <a href="./assets/technical_academic_resume.pdf" target="_blank" rel="noopener">
             <img src="./assets/resume-preview.jpg" alt="个人简历首页预览" width="636" height="900" />
@@ -54,134 +54,147 @@
     </header>
 
     <section class="intro" aria-labelledby="research-title">
-      <h2 id="research-title">研究主线</h2>
+      <h2 id="research-title">研究与工程主线</h2>
       <p>
-        我关注如何把模型、动作空间与执行系统放进同一条实时闭环：让结构化决策更快，让具身智能体的动作接口能够扩展，
-        并让模型真正运行在个人设备上。从实时 Function Calling，到机器人闭环，再到端侧 AI 游戏，核心问题都是让智能体跟上真实世界的节奏。
+        我的科研、工程实践与产品创业围绕同一条连续主线展开：在受限硬件带宽与严格交互时限下，让单个模型通过一次共享理解并发完成思考与多通道行动。从结构化工具字段的并行解码（SimpleTool），到连续三维动作生成与真实机器人多模态交互闭环（SimpleText2Motion / SimpleToolVLA），再到手机端侧的六头并行推理与应用隔离环境强化学习（SimpleThinking），核心目标始终是消除串行自回归瓶颈，让智能体真正跑在终端设备上并跟上物理世界的实时节奏。
       </p>
     </section>
 
     <section aria-labelledby="projects-title">
       <div class="section-heading">
-        <h2 id="projects-title">代表项目</h2>
-        <p>Research, systems, and product</p>
+        <h2 id="projects-title">核心系统与产品演进</h2>
+        <p>Architecture · Edge Runtime · Product</p>
       </div>
+
+      <article class="project project-with-figure simplelove-project">
+        <div class="project-copy">
+          <p class="project-type">端侧多路并行系统与创业主线 · 上海简爱智生科技</p>
+          <h3>SimpleThinking &amp; SimpleLove</h3>
+          <p class="project-subtitle">Device-Native Parallel Reasoning, Edge Kernels &amp; Local-First Agent Systems</p>
+          <p>
+            将共享前缀多分支架构从工具参数进一步推进至非流式多通道交互信号与手机端侧六头并行推理（意图、事实/时间核验、行动门控、边界排雷、主体立场与多轮节奏并行解码后无缝接续主输出）。针对移动端定制配对寄存器 GeGLU（耗时 -36.1%）与滑窗共享 SDPA（-51.7%）内核，在 iPhone 17 Pro Max（INT4）上实现 2B 六路 201.6 tok/s、4B 六路 97.9 tok/s 聚合吞吐，并构建含记忆召回与原生工具回执的应用隔离强化学习环境。该技术底座一方面面向手机、车载、游戏与具身团队提供 B2B 端侧推理与多通道策略工程交付，另一方面驱动自研本地优先买断制智能体产品 SimpleFun。
+          </p>
+          <div class="project-links">
+            <a class="startup-link" href="https://www.simplelove.fun/" target="_blank" rel="noopener">公司官网与实测看板 ↗</a>
+            <a href="https://www.simplelove.fun/#b2b" target="_blank" rel="noopener">B2B 端侧技术合作</a>
+          </div>
+        </div>
+        <figure>
+          <img src="./assets/project-simplethinking.svg" alt="SimpleThinking 手机端侧六头并行推理架构与真机吞吐" />
+          <figcaption>单次共享 Prefill 驱动六路正交判断并接续 MAIN；iPhone 17 Pro Max 实测 2B 201.6 / 4B 97.9 tok/s。</figcaption>
+        </figure>
+      </article>
 
       <article class="project project-with-figure">
         <div class="project-copy">
-          <p class="project-type">ICML 2026 · 第一作者</p>
+          <p class="project-type">结构化并行解码底座 · ICML 2026</p>
           <h3>SimpleTool / RealtimeTool</h3>
           <p class="project-subtitle">Parallel Decoding for Real-Time LLM Function Calling</p>
           <p>
-            面向实时 Function Calling 的结构化输出压缩与多头并行解码方法。通过共享 Prefix / KV Cache，
-            让函数名与参数并行生成，减少串行自回归解码开销；在 Qwen 0.5B–14B 系列上验证，典型端到端加速 3–6×，最高 9.6×，
-            RTX 4090 上 4B 模型达到 61.2 ms P50 Function Calling 延迟，约 16 Hz。
+            面向实时工具调用的结构化输出压缩（减少 4–6× 语法冗余）与共享前缀多头并行解码方法。利用自回归解码阶段的内存带宽冗余，让函数名与各路参数在同一窄批中并发生成并独立终止，将端到端耗时由各字段长度之和压缩为最长单分支。在 0.5B–30B 模型族上验证，典型提速 3–6×（峰值 9.6×），RTX 4090 上 4B AWQ 达到 61.2 ms P50 延迟（约 16 Hz），八路单分支速度保留率 93.0%。
           </p>
           <div class="project-links">
-            <a href="https://icml.cc/virtual/2026/poster/62617" target="_blank" rel="noopener">ICML 论文页</a>
-            <a href="https://arxiv.org/abs/2603.00030" target="_blank" rel="noopener">arXiv</a>
-            <a href="https://github.com/HaxxorCialtion/SimpleTool" target="_blank" rel="noopener">代码</a>
-            <a href="https://github.com/HaxxorCialtion/SimpleTool/blob/main/assets/realtimetool_icml2026_poster.pdf" target="_blank" rel="noopener">海报</a>
+            <a href="https://arxiv.org/abs/2603.00030" target="_blank" rel="noopener">arXiv 论文</a>
+            <a href="https://github.com/HaxxorCialtion/SimpleTool" target="_blank" rel="noopener">开源代码与模型</a>
+            <a href="https://icml.cc/virtual/2026/poster/62617" target="_blank" rel="noopener">ICML 页面</a>
           </div>
         </div>
         <figure>
           <img src="./assets/project-simpletool.png" alt="SimpleTool 多头并行函数调用架构" />
-          <figcaption>Shared prefix / KV，function 与 arguments 并行解码。</figcaption>
+          <figcaption>共享 Prefix / KV Cache，函数名与各参数分支并行解码。</figcaption>
         </figure>
       </article>
 
       <article class="project project-vla">
         <div class="project-copy">
-          <p class="project-type">在研 · LLM / VLM as Policy</p>
-          <h3>SimpleToolVLA</h3>
-          <p class="project-subtitle">具身智能的结构化动作接口</p>
+          <p class="project-type">具身连续动作与跨平台实时交互</p>
+          <h3>SimpleToolVLA &amp; SimpleText2Motion</h3>
+          <p class="project-subtitle">Structured Action Interfaces &amp; Hidden-State Motion Generation for Physical Loops</p>
           <p>
-            将具身操作建模为语言定义的 Tool Calling，以带类型约束和连续参数的工具调用统一表达机器人动作与技能。
-            研究 LLM / VLM 高层策略与底层运动控制器的分层集成，在感知、决策、执行闭环中考察动作参数、实时延迟与任务泛化；
-            基于 MuJoCo 等仿真环境搭建桌面操作实验及数据合成、蒸馏流程。
+            把离散工具并行延伸至连续物理控制与数字人身体表达：SimpleToolVLA 将机器人操作统一建模为带类型约束与连续参数的 Tool Calling，结合 MuJoCo 仿真与真实人形机器人多人语音-动作交互系统验证高层语义策略、在线蒸馏（OPD/RL）与底层运控的实时闭环；SimpleText2Motion 直接复用冻结 LLM 中间隐状态驱动轻量 50M Flow-Matching DiT 生成三维人体动作，省去独立大文本编码器，在 Apple M4 Pro 上纯 C++ / ONNX 生成 3 秒动作仅需 71.3 ms。
           </p>
-          <div class="research-flow" aria-label="SimpleToolVLA 研究路径">
-            <span>Perception</span><b>→</b><span>tool(args)</span><b>→</b><span>Controller</span><b>→</b><span>Physical loop</span>
+          <div class="research-flow" aria-label="具身实时闭环路径">
+            <span>Multimodal Perception</span><b>→</b><span>Parallel Policy &amp; Hidden State</span><b>→</b><span>Typed tool(args) / DiT Motion</span><b>→</b><span>Physical Actuator</span>
           </div>
-        </div>
-      </article>
-
-      <article class="project project-with-figure simplelove-project">
-        <div class="project-copy">
-          <p class="project-type">创业项目 · 端侧 AI 游戏引擎</p>
-          <h3>SimpleFun</h3>
-          <p class="project-subtitle">一个模型 · 一台手机 · 无数小世界</p>
-          <p>
-            SimpleFun 把 AI 玩、AI 做、AI 改接在同一套 mini-app 协议里：一个小模型在手机上同步输出台词、表情、心声与行动；
-            AI-UGC 引擎将图、音、文变成可玩的小游戏；Remix 引擎在原作上改，真引擎试玩兜底。已有 100+ 个可运行 mini-app，
-            端侧模型采用 0.8B 随包、2B / 4B 按需下载的路线。公开产品入口沿用 simplelove.fun。
-          </p>
           <div class="project-links">
-            <a href="https://simplelove.fun/" target="_blank" rel="noopener">产品入口 ↗</a>
-            <a href="https://github.com/SimpleLoveAI/SimpleLove" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://github.com/HaxxorCialtion/SimpleTool-VLM" target="_blank" rel="noopener">SimpleTool-VLM</a>
+            <a href="https://github.com/HaxxorCialtion/SimpleText2Motion" target="_blank" rel="noopener">SimpleText2Motion</a>
           </div>
         </div>
-        <figure>
-          <img src="./assets/project-simplefun.png" alt="SimpleFun 端侧 AI 游戏产品界面" />
-          <figcaption>AI 玩、AI 做、AI 改：端侧 NPC 与可 Remix 的互动内容。</figcaption>
-        </figure>
       </article>
     </section>
 
     <section class="timeline-section" aria-labelledby="background-title">
-      <h2 id="background-title">科研与工程经历</h2>
+      <h2 id="background-title">研发与创业历程</h2>
       <div class="timeline">
         <div>
           <time>2026.10 – 至今</time>
-          <p><strong>SimpleFun</strong><span>上海简爱智生科技有限公司创始人</span></p>
+          <p>
+            <strong>上海简爱智生科技有限公司（上海创智学院在孵企业 OPC）</strong>
+            <span>创始人 · 研发端侧多路并行推理系统（SimpleThinking）、B2B 终端工程交付与本地优先的买断制智能体产品</span>
+          </p>
         </div>
         <div>
           <time>2026.06 – 2026.10</time>
-          <p><strong>米哈游实习: 后训练&amp;宇树科技G1合作落地项目</strong></p>
+          <p>
+            <strong>人形机器人实时多模态交互系统研发（米哈游 × 宇树 G1 合作项目）</strong>
+            <span>负责多人语音、动作与线下长时实时交互闭环落地，参与交互智能体后训练（SFT / OPD / RL）</span>
+          </p>
         </div>
         <div>
-          <time>2026 – 至今</time>
-          <p><strong>SimpleToolVLA</strong><span>LLM / VLM as Policy · 机器人闭环实时决策与结构化动作接口</span></p>
+          <time>2026.02 – 至今</time>
+          <p>
+            <strong>SimpleToolVLA / SimpleText2Motion</strong>
+            <span>具身连续动作工具化接口、复用隐状态的实时动作生成与零 Python 依赖跨平台 C++ 引擎部署</span>
+          </p>
         </div>
         <div>
           <time>2025.10 – 至今</time>
-          <p><strong>SimpleTool / SimpleLove</strong><span>端侧模型训练与推理 Infra · SFT、蒸馏、多头推理、跨平台部署</span></p>
+          <p>
+            <strong>SimpleTool / RealtimeTool</strong>
+            <span>共享前缀多头结构化并行解码架构、大规模轨迹合成与跨端推理基础设施（ICML 2026）</span>
+          </p>
         </div>
         <div>
           <time>2025.09 – 至今</time>
-          <p><strong>上海创智学院 / 上海交通大学</strong><span>博士研究生（LLM 方向）· 导师：黄增峰教授</span></p>
+          <p>
+            <strong>上海创智学院 / 上海交通大学</strong>
+            <span>直博研究生（大语言模型架构、后训练与推理系统）· 导师：黄增峰教授</span>
+          </p>
         </div>
         <div>
           <time>2021.09 – 2025.06</time>
-          <p><strong>上海交通大学</strong><span>理学学士，化学专业（计算化学方向）</span></p>
+          <p>
+            <strong>上海交通大学</strong>
+            <span>理学学士，化学专业（计算化学方向）</span>
+          </p>
         </div>
       </div>
     </section>
 
     <section class="skills-section" aria-labelledby="skills-title">
-      <h2 id="skills-title">技术能力</h2>
+      <h2 id="skills-title">全栈技术栈</h2>
       <div class="skill-grid">
-        <p><strong>模型与算法</strong><span>Transformer、LLM Post-training、SFT / RL、LoRA、模型蒸馏、结构化 / 并行解码、VLM Agent、LLM as Policy</span></p>
-        <p><strong>训练与推理</strong><span>PyTorch、Transformers、vLLM、SGLang、llama.cpp、MLX、量化部署、KV Cache、推理性能分析</span></p>
-        <p><strong>工程实践</strong><span>合成数据构建、自动化评测、推理链路 profiling、机器人真机调试、Apple Silicon 与 iPhone 端侧集成</span></p>
+        <p><strong>架构与后训练</strong><span>多分支共享前缀解码、SFT / 在线自蒸馏 (OPD) / 应用隔离环境 RL、多头贡献消融、VLM as Policy、Flow-Matching 动作生成</span></p>
+        <p><strong>推理内核与基建</strong><span>Apple Metal / MLX 窄批算子优化（配对 GeGLU、共享前缀与滑窗 SDPA）、INT4 W4A16 量化、自定义 llama.cpp / vLLM / SGLang / ONNX Runtime</span></p>
+        <p><strong>端到端系统交付</strong><span>iPhone / macOS / Windows / Linux 跨平台原生集成、端侧向量记忆与确定性语音/歌唱合成、人形机器人真机实时交互联调</span></p>
       </div>
     </section>
 
     <section class="join" aria-labelledby="join-title">
-      <p class="project-type">Open invitation</p>
-      <h2 id="join-title">一起做AI-Native产品</h2>
+      <p class="project-type">Industry &amp; Product Collaboration</p>
+      <h2 id="join-title">围绕真实端侧大模型与智能体产品展开合作</h2>
       <p>
-        SimpleFun 正在寻找早期 VC、合伙人，以及端侧推理、游戏设计、IP、B2B 和工作室合作方。
-        如果你关心把推理放进手机、把内容变成代码，欢迎联系我，一起做实时推理与 AI-native 玩法。
+        简爱智生坚持底层推理系统研发与独立精品买断产品并行：一方面打造本地优先、数据归于用户的端侧 Personal AI；另一方面面向智能终端、汽车座舱、游戏工作室与具身机器人团队开放端侧窄批并行推理优化、多通道 Agent 策略后训练及紧凑 PoC 工程合作。欢迎产业技术团队与认同精品买断理念的产品、设计、内容伙伴直接邮件联系。
       </p>
       <div class="link-row">
-        <a class="startup-link" href="https://simplelove.fun/" target="_blank" rel="noopener">simplelove.fun ↗</a>
-        <a href="mailto:cialtion737410@sjtu.edu.cn?subject=SimpleFun%20Collaboration">联系我</a>
+        <a class="startup-link" href="https://www.simplelove.fun/" target="_blank" rel="noopener">www.simplelove.fun ↗</a>
+        <a href="mailto:cialtion737410@sjtu.edu.cn?subject=SimpleLove%20%E6%8A%80%E6%9C%AF%E4%B8%8E%E4%BA%A7%E4%B8%9A%E5%90%88%E4%BD%9C">cialtion737410@sjtu.edu.cn</a>
       </div>
     </section>
 
     <footer>
-      <span>© 2026 石枭昕</span>
+      <span>© 2026 石枭昕 · 上海简爱智生科技有限公司</span>
       <a href="https://github.com/HaxxorCialtion/HaxxorCialtion.github.io" target="_blank" rel="noopener">Source</a>
     </footer>
   </main>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
+  <rect width="800" height="600" rx="12" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="768" height="568" rx="10" fill="#FFFFFF" stroke="#DCE4EC" stroke-width="1.5"/>
+
+  <!-- Title Header -->
+  <text x="44" y="54" fill="#0F172A" font-size="18" font-weight="700">SimpleThinking · Device-Native 6-Head Parallel Reasoning</text>
+  <text x="44" y="76" fill="#64748B" font-size="12.5">One shared prefill, narrow-batch parallel cognitive heads, seamless MAIN continuation</text>
+  <rect x="574" y="36" width="182" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="665" y="54" text-anchor="middle" fill="#1D4ED8" font-size="11.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">INT4 · W4A16 · Shared KV</text>
+
+  <!-- Stage 1: Shared Prefill -->
+  <rect x="44" y="100" width="712" height="68" rx="10" fill="#0F172A"/>
+  <text x="68" y="127" fill="#7DD3FC" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">STAGE 1 · SINGLE SHARED PREFILL (1× KV &amp; PLE MMAP)</text>
+  <text x="68" y="150" fill="#F8FAFC" font-size="14" font-weight="600">System Contract + Native Tool Schema + Rolling History + Ephemeral Context</text>
+
+  <!-- Arrows Down -->
+  <line x1="400" y1="168" x2="400" y2="196" stroke="#64748B" stroke-width="2"/>
+  <line x1="104" y1="196" x2="696" y2="196" stroke="#64748B" stroke-width="2"/>
+  <line x1="104" y1="196" x2="104" y2="214" stroke="#64748B" stroke-width="2"/>
+  <line x1="222" y1="196" x2="222" y2="214" stroke="#64748B" stroke-width="2"/>
+  <line x1="341" y1="196" x2="341" y2="214" stroke="#64748B" stroke-width="2"/>
+  <line x1="459" y1="196" x2="459" y2="214" stroke="#64748B" stroke-width="2"/>
+  <line x1="578" y1="196" x2="578" y2="214" stroke="#64748B" stroke-width="2"/>
+  <line x1="696" y1="196" x2="696" y2="214" stroke="#64748B" stroke-width="2"/>
+
+  <!-- 6 Parallel Heads -->
+  <g>
+    <rect x="44" y="214" width="110" height="104" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.5"/>
+    <text x="99" y="238" text-anchor="middle" fill="#0369A1" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">&lt;H1&gt;</text>
+    <text x="99" y="260" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Intent</text>
+    <text x="99" y="279" text-anchor="middle" fill="#475569" font-size="11">Subtext &amp;</text>
+    <text x="99" y="295" text-anchor="middle" fill="#475569" font-size="11">user state</text>
+
+    <rect x="164" y="214" width="110" height="104" rx="8" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+    <text x="219" y="238" text-anchor="middle" fill="#15803D" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">&lt;H2&gt;</text>
+    <text x="219" y="260" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Grounding</text>
+    <text x="219" y="279" text-anchor="middle" fill="#475569" font-size="11">Clock math &amp;</text>
+    <text x="219" y="295" text-anchor="middle" fill="#475569" font-size="11">memory check</text>
+
+    <rect x="284" y="214" width="110" height="104" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.5"/>
+    <text x="339" y="238" text-anchor="middle" fill="#4338CA" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">&lt;H3&gt;</text>
+    <text x="339" y="260" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Action Gate</text>
+    <text x="339" y="279" text-anchor="middle" fill="#475569" font-size="11">Tool trigger &amp;</text>
+    <text x="339" y="295" text-anchor="middle" fill="#475569" font-size="11">param verify</text>
+
+    <rect x="406" y="214" width="110" height="104" rx="8" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.5"/>
+    <text x="461" y="238" text-anchor="middle" fill="#C2410C" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">&lt;H4&gt;</text>
+    <text x="461" y="260" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Guardrails</text>
+    <text x="461" y="279" text-anchor="middle" fill="#475569" font-size="11">Failure modes</text>
+    <text x="461" y="295" text-anchor="middle" fill="#475569" font-size="11">&amp; boundaries</text>
+
+    <rect x="526" y="214" width="110" height="104" rx="8" fill="#FAF5FF" stroke="#E9D5FF" stroke-width="1.5"/>
+    <text x="581" y="238" text-anchor="middle" fill="#7E22CE" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">&lt;H5&gt;</text>
+    <text x="581" y="260" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Stance</text>
+    <text x="581" y="279" text-anchor="middle" fill="#475569" font-size="11">Role angle &amp;</text>
+    <text x="581" y="295" text-anchor="middle" fill="#475569" font-size="11">consistency</text>
+
+    <rect x="646" y="214" width="110" height="104" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.5"/>
+    <text x="701" y="238" text-anchor="middle" fill="#0F766E" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">&lt;H6&gt;</text>
+    <text x="701" y="260" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="700">Pacing</text>
+    <text x="701" y="279" text-anchor="middle" fill="#475569" font-size="11">Expression &amp;</text>
+    <text x="701" y="295" text-anchor="middle" fill="#475569" font-size="11">turn rhythm</text>
+  </g>
+
+  <!-- Merge Lines -->
+  <line x1="104" y1="318" x2="104" y2="338" stroke="#64748B" stroke-width="2"/>
+  <line x1="222" y1="318" x2="222" y2="338" stroke="#64748B" stroke-width="2"/>
+  <line x1="341" y1="318" x2="341" y2="338" stroke="#64748B" stroke-width="2"/>
+  <line x1="459" y1="318" x2="459" y2="338" stroke="#64748B" stroke-width="2"/>
+  <line x1="578" y1="318" x2="578" y2="338" stroke="#64748B" stroke-width="2"/>
+  <line x1="696" y1="318" x2="696" y2="338" stroke="#64748B" stroke-width="2"/>
+  <line x1="104" y1="338" x2="696" y2="338" stroke="#64748B" stroke-width="2"/>
+  <line x1="400" y1="338" x2="400" y2="362" stroke="#64748B" stroke-width="2"/>
+
+  <!-- Stage 3: MAIN Continuation -->
+  <rect x="44" y="362" width="712" height="68" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="68" y="388" fill="#0F766E" font-size="11.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">STAGE 3 · &lt;/H&gt; MERGE + &lt;channel|&gt; ⇒ MAIN CONTINUATION &amp; SANDBOX RL</text>
+  <text x="68" y="411" fill="#0F172A" font-size="14" font-weight="600">Grounded Dialogue · Receipt-Verified Native Tool Calls · Deterministic On-Device Audio</text>
+
+  <!-- Bottom Verified Telemetry Strip -->
+  <rect x="44" y="452" width="226" height="102" rx="10" fill="#0F172A"/>
+  <text x="64" y="478" fill="#94A3B8" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">iPhone 17 Pro Max · E2B</text>
+  <text x="64" y="512" fill="#34D399" font-size="27" font-weight="800" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">201.6 tok/s</text>
+  <text x="64" y="536" fill="#CBD5E1" font-size="11.5">6-way shared KV (44.7 1-way)</text>
+
+  <rect x="287" y="452" width="226" height="102" rx="10" fill="#0F172A"/>
+  <text x="307" y="478" fill="#94A3B8" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">iPhone 17 Pro Max · E4B</text>
+  <text x="307" y="512" fill="#38BDF8" font-size="27" font-weight="800" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">97.9 tok/s</text>
+  <text x="307" y="536" fill="#CBD5E1" font-size="11.5">6-way shared KV (23.2 1-way)</text>
+
+  <rect x="530" y="452" width="226" height="102" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="550" y="478" fill="#475569" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">METAL KERNELS &amp; RL</text>
+  <text x="550" y="508" fill="#0F172A" font-size="21" font-weight="800" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">-36.1% / -51.7%</text>
+  <text x="550" y="536" fill="#475569" font-size="11.5">Paired GeGLU / Sliding SDPA</text>
+</svg>

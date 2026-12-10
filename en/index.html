@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Xiaoxin Shi / 石枭昕</title>
-  <meta name="description" content="Xiaoxin Shi is a Ph.D. student working on LLM post-training, inference systems, embodied agents, and on-device multimodal models." />
+  <meta name="description" content="Xiaoxin Shi, Ph.D. researcher at Shanghai Innovation Institute and Shanghai Jiao Tong University, building device-native parallel LLMs, edge inference kernels, environment RL, and real-time embodied agents." />
   <meta property="og:title" content="Xiaoxin Shi / 石枭昕" />
-  <meta property="og:description" content="LLM post-training, inference infrastructure, embodied agents, and on-device AI." />
+  <meta property="og:description" content="Device-native parallel LLMs, post-training &amp; RL, edge inference systems, and real-time embodied agents." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://haxxorcialtion.github.io/en/" />
   <link rel="canonical" href="https://haxxorcialtion.github.io/en/" />
   <link rel="alternate" hreflang="zh-CN" href="https://haxxorcialtion.github.io/" />
-  <link rel="stylesheet" href="../assets/style.css?v=20261108-previews" />
+  <link rel="stylesheet" href="../assets/style.css?v=20261212" />
 </head>
 <body>
   <main class="page">
@@ -24,23 +24,22 @@
         <a class="language-link" href="../" lang="zh-CN">中文</a>
       </nav>
 
-      <p class="eyebrow">LLM post-training · Inference infra · Embodied agents · On-device AI</p>
+      <p class="eyebrow">Device-Native LLMs · Parallel Decoding · Post-Training &amp; RL · Embodied Systems</p>
       <div class="hero-body">
-      <div class="hero-copy">
-      <h1>Xiaoxin Shi <span>石枭昕</span></h1>
-      <p class="lead">
-        Research interests: LLM architecture and post-training, real-time function calling, inference systems optimization,
-        embodied agents, and on-device multimodal models.
-      </p>
-      <p class="current">
-        Ph.D. student at Shanghai Innovation Institute / Shanghai Jiao Tong University, working on LLMs with Prof. Zengfeng Huang.
-      </p>
-        <div class="link-row" aria-label="Profile links">
-          <a href="mailto:cialtion737410@sjtu.edu.cn">Email</a>
-          <a href="https://github.com/HaxxorCialtion" target="_blank" rel="me noopener">GitHub</a>
-          <a class="startup-link" href="https://simplelove.fun/" target="_blank" rel="noopener">SimpleFun ↗</a>
+        <div class="hero-copy">
+          <h1>Xiaoxin Shi <span>石枭昕</span></h1>
+          <p class="lead">
+            Co-designing multi-branch parallel LLM architectures, RL post-training, and narrow-batch edge inference runtimes under real-world hardware memory-bandwidth and latency constraints.
+          </p>
+          <p class="current">
+            Ph.D. researcher at Shanghai Innovation Institute / Shanghai Jiao Tong University (Advisor: Prof. Zengfeng Huang) · Founder of SimpleLove Intelligence Technology.
+          </p>
+          <div class="link-row" aria-label="Profile links">
+            <a href="mailto:cialtion737410@sjtu.edu.cn">Email</a>
+            <a href="https://github.com/HaxxorCialtion" target="_blank" rel="me noopener">GitHub</a>
+            <a class="startup-link" href="https://www.simplelove.fun/?lang=en" target="_blank" rel="noopener">SimpleLove Official ↗</a>
+          </div>
         </div>
-      </div>
         <nav class="featured-links" aria-label="Profile resources">
           <a href="../assets/technical_academic_resume.pdf" target="_blank" rel="noopener">
             <img src="../assets/resume-preview.jpg" alt="Personal CV first-page preview" width="636" height="900" />
@@ -55,139 +54,147 @@
     </header>
 
     <section class="intro" aria-labelledby="research-title">
-      <h2 id="research-title">Research thread</h2>
+      <h2 id="research-title">Coherent Thread</h2>
       <p>
-        I work on putting the model, action space, and execution system into one real-time loop: faster structured decisions,
-        scalable embodied action interfaces, and models that actually run on personal devices. From real-time function calling,
-        to robot control loops, to on-device AI games, the common question is how an agent can keep up with the physical world.
+        My research, systems engineering, and startup work follow one continuous thread: enabling a single resource-constrained model to think and act across multiple channels in real time from a single shared prefill. Moving from parallel decoding of structured tool arguments (SimpleTool), to continuous 3D motion synthesis and physical humanoid interaction loops (SimpleText2Motion / SimpleToolVLA), and now to 6-head mobile parallel reasoning with sandboxed environment RL (SimpleThinking), the unifying goal is eliminating serial autoregressive bottlenecks so intelligent agents run natively on personal and physical devices.
       </p>
     </section>
 
     <section aria-labelledby="projects-title">
       <div class="section-heading">
-        <h2 id="projects-title">Selected projects</h2>
-        <p>Research, systems, and product</p>
+        <h2 id="projects-title">Systems &amp; Product Evolution</h2>
+        <p>Architecture · Edge Runtime · Product</p>
       </div>
+
+      <article class="project project-with-figure simplelove-project">
+        <div class="project-copy">
+          <p class="project-type">Device-Native Parallel Reasoning &amp; Startup · SimpleLove</p>
+          <h3>SimpleThinking &amp; SimpleLove</h3>
+          <p class="project-subtitle">6-Head Mobile Parallel Inference, Metal Kernels &amp; Local-First Agent Systems</p>
+          <p>
+            Extends shared-prefix parallel decoding from tool fields to early non-streaming control signals and 6-head mobile reasoning—concurrently evaluating intent, factual/clock grounding, action gating, guardrails, persona stance, and multi-turn pacing before continuing into MAIN dialogue or native tool calls. Powered by custom paired-register GeGLU (-36.1% GPU time) and sliding-window SDPA (-51.7%) Metal kernels, it reaches 201.6 tok/s (2B, 6-way) and 97.9 tok/s (4B, 6-way) INT4 decode throughput on iPhone 17 Pro Max, paired with an isolated application RL environment (12,198 filtered HEAD targets). This stack powers both B2B edge-AI engineering deliverables and SimpleFun, our local-first buyout Personal AI product.
+          </p>
+          <div class="project-links">
+            <a class="startup-link" href="https://www.simplelove.fun/?lang=en" target="_blank" rel="noopener">Official Site &amp; Benchmarks ↗</a>
+            <a href="https://www.simplelove.fun/?lang=en#b2b" target="_blank" rel="noopener">B2B Engineering</a>
+          </div>
+        </div>
+        <figure>
+          <img src="../assets/project-simplethinking.svg" alt="SimpleThinking 6-head mobile parallel reasoning architecture and iPhone benchmarks" />
+          <figcaption>Shared-prefix 6-head assessment merging into MAIN; 201.6 tok/s (2B) &amp; 97.9 tok/s (4B) on iPhone 17 Pro Max.</figcaption>
+        </figure>
+      </article>
 
       <article class="project project-with-figure">
         <div class="project-copy">
-          <p class="project-type">ICML 2026 · First author</p>
+          <p class="project-type">Parallel Structured Decoding · ICML 2026</p>
           <h3>SimpleTool / RealtimeTool</h3>
           <p class="project-subtitle">Parallel Decoding for Real-Time LLM Function Calling</p>
           <p>
-            A structured-output compression and multi-head decoding method for real-time function calling. Shared Prefix / KV Cache
-            allows function names and arguments to be generated concurrently, reducing serial autoregressive overhead. Across Qwen
-            models from 0.5B to 14B, it achieves 3–6× typical end-to-end speedup and up to 9.6×; a 4B model reaches 61.2 ms P50,
-            or about 16 Hz, on an RTX 4090.
+            Compresses structured tool-call syntax by 4–6× and harvests memory-bound decode slack via shared-prefix multi-branch decoding—generating function names and independent arguments concurrently so wall-clock latency scales with the longest argument rather than total token length. Validated across 0.5B–30B models with 3–6× typical speedup (up to 9.6×), reaching 61.2 ms P50 latency (~16 Hz) for 4B AWQ on RTX 4090 with 93.0% per-branch TPOT retention at 8-way width.
           </p>
           <div class="project-links">
-            <a href="https://icml.cc/virtual/2026/poster/62617" target="_blank" rel="noopener">ICML page</a>
             <a href="https://arxiv.org/abs/2603.00030" target="_blank" rel="noopener">arXiv</a>
-            <a href="https://github.com/HaxxorCialtion/SimpleTool" target="_blank" rel="noopener">Code</a>
-            <a href="https://github.com/HaxxorCialtion/SimpleTool/blob/main/assets/realtimetool_icml2026_poster.pdf" target="_blank" rel="noopener">Poster</a>
+            <a href="https://github.com/HaxxorCialtion/SimpleTool" target="_blank" rel="noopener">Code &amp; Models</a>
+            <a href="https://icml.cc/virtual/2026/poster/62617" target="_blank" rel="noopener">ICML Page</a>
           </div>
         </div>
         <figure>
           <img src="../assets/project-simpletool.png" alt="SimpleTool multi-head parallel function-calling architecture" />
-          <figcaption>Shared prefix / KV with parallel decoding of function names and arguments.</figcaption>
+          <figcaption>Shared prefix / KV cache with concurrent decoding of function names and arguments.</figcaption>
         </figure>
       </article>
 
       <article class="project project-vla">
         <div class="project-copy">
-          <p class="project-type">Ongoing · LLM / VLM as Policy</p>
-          <h3>SimpleToolVLA</h3>
-          <p class="project-subtitle">Structured action interfaces for embodied intelligence</p>
+          <p class="project-type">Embodied Control &amp; Native Motion Runtime</p>
+          <h3>SimpleToolVLA &amp; SimpleText2Motion</h3>
+          <p class="project-subtitle">Structured Action Interfaces &amp; Hidden-State Motion Synthesis for Physical Loops</p>
           <p>
-            SimpleToolVLA models embodied operation as language-defined tool calling, using typed tools with continuous parameters
-            to express robot actions and skills. The work studies how high-level LLM / VLM policies integrate with low-level motion
-            controllers, and evaluates action parameters, real-time latency, and task generalization in the perception–decision–execution loop.
-            MuJoCo-based tabletop experiments support data synthesis and distillation.
+            Bridging discrete parallel decoding into continuous physical action: SimpleToolVLA formulates robot skills as typed continuous-parameter tool calls, evaluating hierarchical VLM policies, online distillation (OPD/RL), and low-level control loops across MuJoCo manipulation and real humanoid multi-party voice-motion interaction. SimpleText2Motion reuses frozen LLM hidden states to drive a 50M Flow-Matching DiT without a separate heavy text encoder, generating 3-second 3D human motion in 71.3 ms on Apple M4 Pro in zero-Python C++ / ONNX.
           </p>
-          <div class="research-flow" aria-label="SimpleToolVLA research path">
-            <span>Perception</span><b>→</b><span>tool(args)</span><b>→</b><span>Controller</span><b>→</b><span>Physical loop</span>
+          <div class="research-flow" aria-label="Embodied real-time loop">
+            <span>Multimodal Perception</span><b>→</b><span>Parallel Policy &amp; Hidden State</span><b>→</b><span>Typed tool(args) / DiT Motion</span><b>→</b><span>Physical Actuator</span>
           </div>
-        </div>
-      </article>
-
-      <article class="project project-with-figure simplelove-project">
-        <div class="project-copy">
-          <p class="project-type">Startup · On-device AI game engine</p>
-          <h3>SimpleFun</h3>
-          <p class="project-subtitle">One model · One phone · Infinite small worlds</p>
-          <p>
-            SimpleFun connects AI play, AI creation, and AI remix through one mini-app protocol. A small model on the phone outputs
-            dialogue, expression, inner state, and action together; the AI-UGC engine turns images, audio, and text into playable games;
-            the Remix engine modifies existing games with a real-engine playtest gate. The current system has 100+ runnable mini-apps,
-            with a 0.8B model bundled and 2B / 4B models downloaded on demand. The public product entry remains simplelove.fun.
-          </p>
           <div class="project-links">
-            <a href="https://simplelove.fun/" target="_blank" rel="noopener">Product entry ↗</a>
-            <a href="https://github.com/SimpleLoveAI/SimpleLove" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://github.com/HaxxorCialtion/SimpleTool-VLM" target="_blank" rel="noopener">SimpleTool-VLM</a>
+            <a href="https://github.com/HaxxorCialtion/SimpleText2Motion" target="_blank" rel="noopener">SimpleText2Motion</a>
           </div>
         </div>
-        <figure>
-          <img src="../assets/project-simplefun.png" alt="SimpleFun on-device AI game product interface" />
-          <figcaption>AI play, AI creation, and AI remix for on-device interactive content.</figcaption>
-        </figure>
       </article>
     </section>
 
     <section class="timeline-section" aria-labelledby="background-title">
-      <h2 id="background-title">Research &amp; engineering</h2>
+      <h2 id="background-title">R&amp;D &amp; Venture Timeline</h2>
       <div class="timeline">
         <div>
           <time>Oct. 2026 – Present</time>
-          <p><strong>SimpleFun</strong><span>Founder, Shanghai Jian'ai Zhisheng Technology Co., Ltd.</span></p>
+          <p>
+            <strong>SimpleLove Intelligence Technology (SII Incubated Enterprise)</strong>
+            <span>Founder · Building mobile multi-head parallel reasoning (SimpleThinking), B2B edge-AI engineering, and local-first buyout agent products</span>
+          </p>
         </div>
         <div>
           <time>Jun. 2026 – Oct. 2026</time>
-          <p><strong>miHoYo internship: post-training &amp; Unitree G1 collaboration</strong></p>
+          <p>
+            <strong>Real-Time Humanoid Multimodal Interaction System (miHoYo × Unitree G1 Project)</strong>
+            <span>End-to-end voice, motion, and multi-party physical interaction loop bring-up; interactive agent post-training (SFT / OPD / RL)</span>
+          </p>
         </div>
         <div>
-          <time>2026 – Present</time>
-          <p><strong>SimpleToolVLA</strong><span>LLM / VLM as Policy · Real-time robot decision-making and structured action interfaces</span></p>
+          <time>Feb. 2026 – Present</time>
+          <p>
+            <strong>SimpleToolVLA / SimpleText2Motion</strong>
+            <span>Typed embodied action interfaces, LLM-hidden-state motion synthesis, and zero-Python C++ cross-platform runtime deployment</span>
+          </p>
         </div>
         <div>
           <time>Oct. 2025 – Present</time>
-          <p><strong>SimpleTool / SimpleLove</strong><span>On-device model training and inference infra · SFT, distillation, multi-head inference, and cross-platform deployment</span></p>
+          <p>
+            <strong>SimpleTool / RealtimeTool</strong>
+            <span>Shared-prefix parallel structured decoding, large-scale trajectory synthesis, and cross-platform inference engines (ICML 2026)</span>
+          </p>
         </div>
         <div>
           <time>Sept. 2025 – Present</time>
-          <p><strong>Shanghai Innovation Institute / Shanghai Jiao Tong University</strong><span>Ph.D. student in LLMs · Advisor: Prof. Zengfeng Huang</span></p>
+          <p>
+            <strong>Shanghai Innovation Institute / Shanghai Jiao Tong University</strong>
+            <span>Ph.D. Researcher (LLM Architecture, Post-Training &amp; Inference Systems) · Advisor: Prof. Zengfeng Huang</span>
+          </p>
         </div>
         <div>
           <time>Sept. 2021 – Jun. 2025</time>
-          <p><strong>Shanghai Jiao Tong University</strong><span>B.S. in Chemistry · Computational chemistry</span></p>
+          <p>
+            <strong>Shanghai Jiao Tong University</strong>
+            <span>B.S. in Chemistry · Computational Chemistry</span>
+          </p>
         </div>
       </div>
     </section>
 
     <section class="skills-section" aria-labelledby="skills-title">
-      <h2 id="skills-title">Technical focus</h2>
+      <h2 id="skills-title">Systems Stack</h2>
       <div class="skill-grid">
-        <p><strong>Models &amp; algorithms</strong><span>Transformers, LLM post-training, SFT / RL, LoRA, distillation, structured / parallel decoding, VLM agents, LLM as Policy</span></p>
-        <p><strong>Training &amp; inference</strong><span>PyTorch, Transformers, vLLM, SGLang, llama.cpp, MLX, quantization, KV Cache, inference profiling</span></p>
-        <p><strong>Engineering</strong><span>Synthetic data, automated evaluation, robot bring-up, Apple Silicon, iPhone deployment, and cross-platform integration</span></p>
+        <p><strong>Architecture &amp; RL</strong><span>Shared-prefix multi-branch decoding, SFT / Online Distillation (OPD) / sandboxed environment RL, multi-head credit ablation, VLM as Policy, Flow-Matching motion</span></p>
+        <p><strong>Inference &amp; Kernels</strong><span>Apple Metal / MLX narrow-batch kernels (paired GeGLU, shared-prefix &amp; sliding SDPA), INT4 W4A16 quantization, custom llama.cpp / vLLM / SGLang / ONNX Runtime</span></p>
+        <p><strong>End-to-End Delivery</strong><span>Native iOS / macOS / Windows / Linux runtimes, on-device vector memory &amp; deterministic vocal synthesis, physical humanoid real-time bring-up</span></p>
       </div>
     </section>
 
     <section class="join" aria-labelledby="join-title">
-      <p class="project-type">Open invitation</p>
-      <h2 id="join-title">Build AI-native products together</h2>
+      <p class="project-type">Industry &amp; Product Collaboration</p>
+      <h2 id="join-title">Partner on Real-Device LLMs &amp; Agent Systems</h2>
       <p>
-        SimpleFun is looking for early-stage VC partners, co-founders, and collaborators across on-device inference, game design,
-        IP, B2B, and studios. If you care about putting inference on the phone and turning content into code, get in touch to build
-        real-time inference and AI-native play together.
+        SimpleLove advances foundational edge-inference systems alongside an independent buyout product studio: building local-first Personal AI on the consumer side while collaborating with mobile hardware, automotive cockpit, gaming, and robotics teams on narrow-batch parallel inference, multi-channel agent post-training, and focused engineering PoCs. Feel free to reach out directly via email.
       </p>
       <div class="link-row">
-        <a class="startup-link" href="https://simplelove.fun/" target="_blank" rel="noopener">simplelove.fun ↗</a>
-        <a href="mailto:cialtion737410@sjtu.edu.cn?subject=SimpleFun%20Collaboration">Get in touch</a>
+        <a class="startup-link" href="https://www.simplelove.fun/?lang=en" target="_blank" rel="noopener">www.simplelove.fun ↗</a>
+        <a href="mailto:cialtion737410@sjtu.edu.cn?subject=SimpleLove%20Technical%20%26%20Industry%20Collaboration">cialtion737410@sjtu.edu.cn</a>
       </div>
     </section>
 
     <footer>
-      <span>© 2026 Xiaoxin Shi</span>
+      <span>© 2026 Xiaoxin Shi · SimpleLove Intelligence Technology</span>
       <a href="https://github.com/HaxxorCialtion/HaxxorCialtion.github.io" target="_blank" rel="noopener">Source</a>
     </footer>
   </main>
